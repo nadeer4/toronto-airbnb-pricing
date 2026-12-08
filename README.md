@@ -2,8 +2,6 @@
 
 How much should a Toronto Airbnb host charge, and how much should prices change with the seasons? This project follows 99 Toronto listings over 12 months (Nov 2025 – Oct 2026), from raw AirROI data through a documented cleaning pipeline, an analysis of four questions, and an interactive **Power BI dashboard**. It ends with practical pricing guidance for hosts.
 
-**Author:** Romaisa Nadeem · *Originally developed for a graduate course in data management and visualization.*
-
 **Tools:** Python (pandas, NumPy, Matplotlib) · Power BI Desktop
 
 ![Power BI dashboard](dashboard/dashboard.png)
