@@ -1,0 +1,55 @@
+q2_segment,location_zone,demand_period,listings,listing_months,avg_occupancy,median_listed_rate,median_booked_rate,avg_revpar,small_group_n_lt_10
+Short-term | Private room,Core (<2.5 km),Low,4,16,0.33,195.0,187.0,61.326,True
+Short-term | Private room,Core (<2.5 km),Shoulder,4,16,0.649,222.0,222.0,146.882,True
+Short-term | Private room,Core (<2.5 km),High,4,16,0.711,294.5,289.5,241.272,True
+Short-term | Private room,Inner (2.5-5 km),Low,5,20,0.249,156.0,149.0,36.446,True
+Short-term | Private room,Inner (2.5-5 km),Shoulder,6,22,0.621,158.0,144.5,97.374,True
+Short-term | Private room,Inner (2.5-5 km),High,6,22,0.702,182.0,179.0,129.606,True
+Short-term | Private room,Outer (>5 km),Low,7,28,0.339,117.0,91.0,33.398,True
+Short-term | Private room,Outer (>5 km),Shoulder,7,28,0.528,120.5,109.0,60.952,True
+Short-term | Private room,Outer (>5 km),High,7,28,0.719,117.0,115.0,90.807,True
+Short-term | Entire 0-1 bedroom,Core (<2.5 km),Low,4,16,0.079,282.5,291.0,22.614,True
+Short-term | Entire 0-1 bedroom,Core (<2.5 km),Shoulder,4,16,0.412,306.0,288.5,122.386,True
+Short-term | Entire 0-1 bedroom,Core (<2.5 km),High,4,16,0.428,382.0,374.0,146.854,True
+Short-term | Entire 0-1 bedroom,Inner (2.5-5 km),Low,4,16,0.231,202.5,195.5,56.412,True
+Short-term | Entire 0-1 bedroom,Inner (2.5-5 km),Shoulder,6,20,0.431,235.0,238.0,100.429,True
+Short-term | Entire 0-1 bedroom,Inner (2.5-5 km),High,6,20,0.645,244.0,237.5,191.192,True
+Short-term | Entire 0-1 bedroom,Outer (>5 km),Low,3,12,0.205,223.0,178.0,37.04,True
+Short-term | Entire 0-1 bedroom,Outer (>5 km),Shoulder,3,12,0.232,253.0,168.5,41.124,True
+Short-term | Entire 0-1 bedroom,Outer (>5 km),High,3,12,0.551,291.5,236.0,154.477,True
+Short-term | Entire 2+ bedrooms,Core (<2.5 km),Low,3,12,0.387,413.5,414.0,154.347,True
+Short-term | Entire 2+ bedrooms,Core (<2.5 km),Shoulder,4,14,0.507,498.5,485.0,246.042,True
+Short-term | Entire 2+ bedrooms,Core (<2.5 km),High,4,14,0.497,604.0,606.0,283.479,True
+Short-term | Entire 2+ bedrooms,Inner (2.5-5 km),Low,5,20,0.2,332.0,343.5,85.974,True
+Short-term | Entire 2+ bedrooms,Inner (2.5-5 km),Shoulder,5,20,0.252,362.0,324.0,127.671,True
+Short-term | Entire 2+ bedrooms,Inner (2.5-5 km),High,5,20,0.607,462.5,509.0,407.754,True
+Short-term | Entire 2+ bedrooms,Outer (>5 km),Low,3,12,0.345,391.0,397.0,130.984,True
+Short-term | Entire 2+ bedrooms,Outer (>5 km),Shoulder,3,12,0.19,388.5,552.0,98.661,True
+Short-term | Entire 2+ bedrooms,Outer (>5 km),High,3,12,0.65,461.0,480.5,343.348,True
+Mid-term | Private room,Core (<2.5 km),Low,6,24,0.332,61.0,60.5,19.005,True
+Mid-term | Private room,Core (<2.5 km),Shoulder,6,24,0.182,58.5,60.0,11.122,True
+Mid-term | Private room,Core (<2.5 km),High,6,24,0.236,57.5,66.0,16.32,True
+Mid-term | Private room,Inner (2.5-5 km),Low,4,16,0.239,71.0,70.0,16.092,True
+Mid-term | Private room,Inner (2.5-5 km),Shoulder,4,16,0.457,70.0,62.5,28.499,True
+Mid-term | Private room,Inner (2.5-5 km),High,4,16,0.548,72.0,70.0,36.196,True
+Mid-term | Private room,Outer (>5 km),Low,4,16,0.097,79.5,50.5,4.866,True
+Mid-term | Private room,Outer (>5 km),Shoulder,4,16,0.225,74.0,66.0,16.267,True
+Mid-term | Private room,Outer (>5 km),High,4,16,0.238,76.0,70.0,16.829,True
+Mid-term | Entire 0-1 bedroom,Core (<2.5 km),Low,10,40,0.168,124.5,119.0,21.494,False
+Mid-term | Entire 0-1 bedroom,Core (<2.5 km),Shoulder,10,38,0.146,128.0,119.0,17.015,False
+Mid-term | Entire 0-1 bedroom,Core (<2.5 km),High,10,37,0.443,138.0,131.0,60.934,False
+Mid-term | Entire 0-1 bedroom,Inner (2.5-5 km),Low,9,36,0.292,104.5,101.0,28.897,True
+Mid-term | Entire 0-1 bedroom,Inner (2.5-5 km),Shoulder,9,36,0.292,102.5,104.0,30.111,True
+Mid-term | Entire 0-1 bedroom,Inner (2.5-5 km),High,9,36,0.535,109.5,105.5,60.412,True
+Mid-term | Entire 0-1 bedroom,Outer (>5 km),Low,12,48,0.259,95.5,91.0,24.306,False
+Mid-term | Entire 0-1 bedroom,Outer (>5 km),Shoulder,12,48,0.179,92.0,92.0,16.416,False
+Mid-term | Entire 0-1 bedroom,Outer (>5 km),High,12,48,0.366,92.0,97.0,37.821,False
+Mid-term | Entire 2+ bedrooms,Core (<2.5 km),Low,4,16,0.269,137.5,141.0,43.273,True
+Mid-term | Entire 2+ bedrooms,Core (<2.5 km),Shoulder,4,14,0.271,173.5,189.0,48.118,True
+Mid-term | Entire 2+ bedrooms,Core (<2.5 km),High,4,13,0.137,201.0,200.0,25.623,True
+Mid-term | Entire 2+ bedrooms,Inner (2.5-5 km),Low,2,8,0.024,209.0,140.0,3.391,True
+Mid-term | Entire 2+ bedrooms,Inner (2.5-5 km),Shoulder,3,10,0.0,224.5,,0.0,True
+Mid-term | Entire 2+ bedrooms,Inner (2.5-5 km),High,3,10,0.31,270.0,282.0,90.433,True
+Mid-term | Entire 2+ bedrooms,Outer (>5 km),Low,5,20,0.05,135.0,131.0,6.407,True
+Mid-term | Entire 2+ bedrooms,Outer (>5 km),Shoulder,5,20,0.255,118.0,114.0,28.693,True
+Mid-term | Entire 2+ bedrooms,Outer (>5 km),High,5,20,0.434,130.5,168.0,69.772,True

@@ -1,0 +1,13 @@
+sample,q2_segment,stay_segment,size_group,listings,avg_occupancy,median_listed_rate,avg_revpar,revpar_p25,median_revpar,revpar_p75,small_group_n_lt_10
+All listings (99),Short-term | Private room,Short-term,Private room,17,0.547,140.0,91.461,69.94,76.75,97.352,False
+All listings (99),Short-term | Entire 0-1 bedroom,Short-term,Entire 0-1 bedroom,13,0.371,263.0,98.851,84.304,91.953,128.202,False
+All listings (99),Short-term | Entire 2+ bedrooms,Short-term,Entire 2+ bedrooms,12,0.38,449.75,200.841,126.317,165.243,249.631,False
+All listings (99),Mid-term | Private room,Mid-term,Private room,14,0.279,67.75,17.945,5.638,10.406,32.204,False
+All listings (99),Mid-term | Entire 0-1 bedroom,Mid-term,Entire 0-1 bedroom,31,0.292,104.0,32.246,15.234,31.702,46.727,False
+All listings (99),Mid-term | Entire 2+ bedrooms,Mid-term,Entire 2+ bedrooms,12,0.206,158.75,35.199,15.465,33.658,46.137,False
+Full-year listings (92),Short-term | Private room,Short-term,Private room,16,0.534,145.5,92.807,71.358,80.83,104.925,False
+Full-year listings (92),Short-term | Entire 0-1 bedroom,Short-term,Entire 0-1 bedroom,11,0.369,291.0,102.911,86.305,91.953,130.57,False
+Full-year listings (92),Short-term | Entire 2+ bedrooms,Short-term,Entire 2+ bedrooms,11,0.407,427.5,215.102,136.862,175.265,273.938,False
+Full-year listings (92),Mid-term | Private room,Mid-term,Private room,14,0.279,67.75,17.945,5.638,10.406,32.204,False
+Full-year listings (92),Mid-term | Entire 0-1 bedroom,Mid-term,Entire 0-1 bedroom,30,0.294,104.0,32.218,14.461,31.375,46.989,False
+Full-year listings (92),Mid-term | Entire 2+ bedrooms,Mid-term,Entire 2+ bedrooms,10,0.22,158.75,37.348,15.085,35.662,56.994,False

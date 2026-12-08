@@ -1,0 +1,14 @@
+decision,result
+D1,"listings file read correctly: 100 rows, 100 unique IDs"
+D2,date converted to a date type
+D8,all checks passed
+D3,excluded listing(s): [1554581]
+D4,92 listings have all 12 months
+D5,465 months with no bookings; 561 with no check-ins (left blank)
+D6,"filled bedrooms 31, beds 1, guests 28"
+D7,"cleaning_fee filled 6, min_nights_avg filled 12; rating_overall left blank"
+D9,17 listings blocked more than 180 nights
+D10,"{'Mid-term': 57, 'Short-term': 42}"
+D11,"{'Entire condo/apartment': 31, 'Private room': 31, 'Entire house/townhouse': 20, 'Entire guest suite': 10, 'Entire loft': 7}"
+D12,36 outlier months; 2 listings with < 5 reviews
+D13,dropped 31 columns from listings and 3 USD columns from monthly

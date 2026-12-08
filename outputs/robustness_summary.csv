@@ -1,0 +1,11 @@
+finding,Main (all data),Excl. imputed listings,Excl. high_block listings,Excl. revenue_outlier rows,Full-year listings only,holds_in_all_checks,fails_in
+Short-term RevPAR rises in summer (% change),235,234,217,172,246,Yes,
+Mid-term RevPAR rises in summer (% change),119,144,124,119,128,Yes,
+Short-term prices rise more than mid-term (% points),28,25,17,9,30,Yes,
+"Short-term: pricier listings fill fewer nights (occupancy gap, pts)",20,8,18,33,18,Yes,
+"Mid-term: pricier listings fill fewer nights (occupancy gap, pts)",11,0,14,11,12,No,Excl. imputed listings
+"Short-term: pricier listings earn more per night (RevPAR gap, $)",159,183,177,44,166,Yes,
+Short-term zone ranking by RevPAR,Core > Inner > Outer,Inner > Core > Outer,Core > Inner > Outer,Core > Inner > Outer,Core > Inner > Outer,No,Excl. imputed listings
+Mid-term zone ranking by RevPAR,Inner > Core > Outer,Inner > Core > Outer,Inner > Outer > Core,Inner > Core > Outer,Inner > Core > Outer,No,Excl. high_block listings
+Short-term best size group by RevPAR,Entire 2+ bedrooms,Entire 2+ bedrooms,Entire 2+ bedrooms,Entire 2+ bedrooms,Entire 2+ bedrooms,Yes,
+Mid-term best size group by RevPAR,Entire 2+ bedrooms,Entire 2+ bedrooms,Entire 0-1 bedroom,Entire 2+ bedrooms,Entire 2+ bedrooms,No,Excl. high_block listings

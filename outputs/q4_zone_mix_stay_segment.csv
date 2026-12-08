@@ -1,0 +1,5 @@
+location_zone,Short-term,Mid-term,All zones,share_Short-term,share_Mid-term
+Core (<2.5 km),12,20,32,0.375,0.625
+Inner (2.5-5 km),17,16,33,0.515,0.485
+Outer (>5 km),13,21,34,0.382,0.618
+All zones,42,57,99,,

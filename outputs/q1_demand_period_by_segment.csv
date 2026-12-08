@@ -1,0 +1,13 @@
+sample,stay_segment,demand_period,listings,listing_months,avg_occupancy,median_listed_rate,median_booked_rate,avg_revpar,small_group_n_lt_10
+All listings (99),Short-term,Low,38,152,0.263,222.0,201.0,62.485,False
+All listings (99),Short-term,Shoulder,42,160,0.445,250.5,224.0,111.508,False
+All listings (99),Short-term,High,42,160,0.626,295.5,278.0,209.534,False
+All listings (99),Mid-term,Low,56,224,0.217,101.0,93.0,21.008,False
+All listings (99),Mid-term,Shoulder,57,222,0.22,102.0,100.0,21.393,False
+All listings (99),Mid-term,High,57,220,0.386,106.0,109.5,45.99,False
+Full-year listings (92),Short-term,Low,38,152,0.263,222.0,201.0,62.485,False
+Full-year listings (92),Short-term,Shoulder,38,152,0.449,252.5,227.0,114.823,False
+Full-year listings (92),Short-term,High,38,152,0.637,299.5,285.0,216.09,False
+Full-year listings (92),Mid-term,Low,54,216,0.213,100.0,92.0,20.279,False
+Full-year listings (92),Mid-term,Shoulder,54,216,0.225,101.5,100.0,21.876,False
+Full-year listings (92),Mid-term,High,54,216,0.391,105.0,108.0,46.248,False

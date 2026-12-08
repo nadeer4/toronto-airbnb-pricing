@@ -1,0 +1,7 @@
+stay_segment,location_zone,listings,median_bedrooms,median_guests,median_amenities,median_km_to_union,n_size_Private room,n_size_Entire 0-1 bedroom,n_size_Entire 2+ bedrooms,n_type_Entire condo/apartment,n_type_Entire guest suite,n_type_Entire house/townhouse,n_type_Entire loft,n_type_Private room
+Short-term,Core (<2.5 km),12,1.0,3.0,53.5,1.95,4,4,4,4,0,2,2,4
+Short-term,Inner (2.5-5 km),17,1.0,2.0,51.0,3.0,6,6,5,2,1,4,4,6
+Short-term,Outer (>5 km),13,1.0,2.0,45.0,7.2,7,3,3,1,0,4,1,7
+Mid-term,Core (<2.5 km),20,1.0,2.0,41.0,1.05,6,10,4,14,0,0,0,6
+Mid-term,Inner (2.5-5 km),16,1.0,2.0,39.0,3.5,4,9,3,3,4,5,0,4
+Mid-term,Outer (>5 km),21,1.0,2.0,34.0,7.3,4,12,5,7,5,5,0,4

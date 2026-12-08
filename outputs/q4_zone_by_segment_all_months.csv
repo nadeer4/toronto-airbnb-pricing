@@ -1,0 +1,7 @@
+stay_segment,location_zone,listings,listing_months,avg_occupancy,median_listed_rate,median_booked_rate,avg_revpar,small_group_n_lt_10
+Short-term,Core (<2.5 km),12,136,0.445,334.5,354.0,155.344,False
+Short-term,Inner (2.5-5 km),17,180,0.447,237.5,224.5,138.253,False
+Short-term,Outer (>5 km),13,156,0.452,156.0,146.5,95.205,False
+Mid-term,Core (<2.5 km),20,230,0.246,117.0,117.0,28.586,False
+Mid-term,Inner (2.5-5 km),16,184,0.345,102.0,99.0,35.452,False
+Mid-term,Outer (>5 km),21,252,0.247,92.0,94.5,25.694,False

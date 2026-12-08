@@ -1,0 +1,9 @@
+stay_segment,price_quartile,listing_months,listings,median_listed_rate,avg_occupancy,avg_revpar,share_months_with_bookings
+Short-term,Q1 lowest,124,15,126.0,0.582,71.301,0.903
+Short-term,Q2,112,19,200.5,0.492,102.104,0.83
+Short-term,Q3,112,20,302.0,0.329,106.934,0.688
+Short-term,Q4 highest,124,18,480.0,0.381,230.732,0.718
+Mid-term,Q1 lowest,168,20,68.0,0.321,20.809,0.476
+Mid-term,Q2,167,24,90.0,0.29,27.051,0.485
+Mid-term,Q3,163,27,117.0,0.273,32.131,0.485
+Mid-term,Q4 highest,168,20,167.0,0.211,37.63,0.369

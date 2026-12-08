@@ -1,0 +1,6 @@
+check,listing_months,listings_Short-term,listings_Mid-term
+Main (all data),1138,42,57
+Excl. imputed listings,687,22,37
+Excl. high_block listings,950,37,45
+Excl. revenue_outlier rows,1102,42,57
+Full-year listings only,1104,38,54

@@ -1,0 +1,7 @@
+q2_segment,avg_revpar_from_monthly,avg_ttm_revpar_provider,listing_level_spearman_rho
+Short-term | Private room,91.46,89.33,0.981
+Short-term | Entire 0-1 bedroom,98.85,91.59,0.981
+Short-term | Entire 2+ bedrooms,200.84,200.96,0.981
+Mid-term | Private room,17.94,17.96,0.981
+Mid-term | Entire 0-1 bedroom,32.25,31.81,0.981
+Mid-term | Entire 2+ bedrooms,35.2,32.88,0.981

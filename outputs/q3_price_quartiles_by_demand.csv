@@ -1,0 +1,25 @@
+stay_segment,demand_period,price_quartile,listing_months,listings,median_listed_rate,avg_occupancy,avg_revpar,share_months_with_bookings
+Short-term,Low,Q1 lowest,40,12,126.0,0.374,41.221,0.85
+Short-term,Low,Q2,36,12,190.0,0.257,47.147,0.667
+Short-term,Low,Q3,36,12,277.5,0.157,40.304,0.472
+Short-term,Low,Q4 highest,40,11,437.5,0.253,117.514,0.65
+Short-term,Shoulder,Q1 lowest,42,13,125.0,0.612,71.644,0.881
+Short-term,Shoulder,Q2,38,14,198.5,0.529,101.6,0.868
+Short-term,Shoulder,Q3,38,14,292.0,0.286,83.891,0.658
+Short-term,Shoulder,Q4 highest,42,15,461.5,0.347,185.321,0.667
+Short-term,High,Q1 lowest,42,14,128.0,0.751,99.605,0.976
+Short-term,High,Q2,38,17,214.0,0.677,154.672,0.947
+Short-term,High,Q3,38,18,359.5,0.535,193.1,0.921
+Short-term,High,Q4 highest,42,17,604.0,0.538,383.97,0.833
+Mid-term,Low,Q1 lowest,56,17,69.0,0.273,16.73,0.518
+Mid-term,Low,Q2,56,17,92.0,0.271,24.844,0.536
+Mid-term,Low,Q3,56,19,112.0,0.202,22.602,0.411
+Mid-term,Low,Q4 highest,56,15,162.0,0.121,19.856,0.232
+Mid-term,Shoulder,Q1 lowest,56,18,65.5,0.327,20.874,0.446
+Mid-term,Shoulder,Q2,56,24,88.0,0.196,17.927,0.357
+Mid-term,Shoulder,Q3,54,22,116.0,0.238,26.824,0.426
+Mid-term,Shoulder,Q4 highest,56,17,167.5,0.118,20.141,0.304
+Mid-term,High,Q1 lowest,56,18,70.0,0.362,24.824,0.464
+Mid-term,High,Q2,55,22,90.0,0.405,38.589,0.564
+Mid-term,High,Q3,53,24,123.0,0.385,47.607,0.623
+Mid-term,High,Q4 highest,56,19,170.0,0.393,72.894,0.571

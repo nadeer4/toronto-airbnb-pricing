@@ -1,0 +1,7 @@
+q2_segment,median_listings_per_month,median_rho_price_occupancy,median_rho_price_revpar
+Mid-term | Entire 0-1 bedroom,31.0,-0.132,-0.086
+Mid-term | Entire 2+ bedrooms,11.0,0.074,0.119
+Mid-term | Private room,14.0,-0.21,-0.134
+Short-term | Entire 0-1 bedroom,11.0,-0.483,-0.176
+Short-term | Entire 2+ bedrooms,11.0,0.116,0.319
+Short-term | Private room,16.0,-0.301,0.426

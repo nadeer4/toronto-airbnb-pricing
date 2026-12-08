@@ -1,0 +1,3 @@
+stay_segment,months,median_rho_price_occupancy,min_rho_price_occupancy,max_rho_price_occupancy,months_negative_price_occupancy,median_rho_price_revpar,min_rho_price_revpar,max_rho_price_revpar
+Mid-term,12,-0.138,-0.284,0.215,10,-0.04,-0.219,0.419
+Short-term,12,-0.298,-0.526,-0.107,12,0.142,-0.126,0.629
